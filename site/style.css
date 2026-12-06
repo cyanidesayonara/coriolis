@@ -1,6 +1,5 @@
-/* Coriolis showcase site — matches the clean zero-framework static look of
-   sibling projects (stemma, path-of-leash-resistance), tuned for a 128x128
-   HUB75 wall display. */
+/* Coriolis showcase site: Braun / industrial hardware manual aesthetic
+   for a 128x128 HUB75 wall display. */
 
 :root {
   --max: 1080px;
@@ -10,8 +9,8 @@
     -apple-system, Roboto, sans-serif;
   --mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular,
     Menlo, Consolas, monospace;
-  --line: color-mix(in srgb, var(--text) 12%, transparent);
-  --radius: 14px;
+  --line: color-mix(in srgb, var(--text) 14%, transparent);
+  --radius: 4px;
 }
 
 * { box-sizing: border-box; }
@@ -124,10 +123,11 @@ button.theme .i-moon { display: none; }
   :root:not([data-theme="dark"]) button.theme .i-moon { display: block; }
 }
 
-/* Hero */
+/* Hero: left-aligned industrial spec-sheet header */
 header.top {
-  padding: 42px 0 12px;
-  text-align: center;
+  padding: 44px 0 28px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
 }
 
 h1, h2, h3 {
@@ -138,29 +138,26 @@ h1, h2, h3 {
 
 h1 {
   margin: 0;
-  font-size: clamp(2.35rem, 7.2vw, 4.15rem);
+  font-size: clamp(2.35rem, 6.4vw, 3.85rem);
   font-weight: 700;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
 .hero-kicker {
-  display: inline-block;
+  display: block;
   margin-bottom: 12px;
-  padding: 3px 12px;
-  border-radius: 999px;
-  background: var(--surface0);
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
 }
 
 .pitch {
-  max-width: 40em;
-  margin: 16px auto 0;
-  font-size: 1.12rem;
+  max-width: 44em;
+  margin: 16px 0 0;
+  font-size: 1.08rem;
   color: var(--subtext);
   text-wrap: pretty;
 }
@@ -168,22 +165,22 @@ h1 {
 .cta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 10px;
-  margin-top: 26px;
+  margin-top: 24px;
 }
 
 .button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 11px 19px;
-  border-radius: 10px;
+  padding: 10px 16px;
+  border-radius: 4px;
   border: 1px solid var(--surface2);
   color: var(--text);
   background: var(--base);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   text-decoration: none;
   cursor: pointer;
 }
@@ -201,26 +198,26 @@ h1 {
 
 ul.chips {
   list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0;
   padding: 0;
-  margin: 18px 0 0;
+  margin: 26px 0 0;
+  border-top: 1px solid var(--line);
 }
 
 ul.chips li {
-  padding: 4px 12px;
-  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--surface1));
-  border-radius: 999px;
-  font-size: 0.85rem;
-  color: var(--text);
-  background: var(--base);
+  padding: 10px 12px 2px 0;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--subtext);
 }
 
 /* Section heads */
 section {
-  margin-top: 68px;
+  margin-top: 64px;
 }
 
 section h2 {
@@ -239,10 +236,9 @@ section h2 {
 /* Live C++ WASM Emulator Cockpit */
 .cockpit {
   background: var(--base);
-  border: 1px solid var(--surface0);
-  border-radius: var(--radius);
+  border: 1px solid var(--surface1);
+  border-radius: 6px;
   padding: 18px;
-  box-shadow: 0 20px 55px var(--glow);
 }
 
 .emu-stage {
