@@ -239,3 +239,8 @@ the repo to a drive letter (`subst X: ...`) before compiling.
 source, the active palette, and monotonic milliseconds. If a scene needs
 something new (audio frames, weather data), extend `Context` with an
 interface the backends can fake — never reach around it.
+
+## Support
+
+Coriolis is free. If it helps you, you can
+[leave a tip on Ko-fi](https://ko-fi.com/santtunykanen).
