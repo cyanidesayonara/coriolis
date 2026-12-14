@@ -242,4 +242,5 @@ interface the backends can fake — never reach around it.
 
 ## Support
 
-If you find this useful, you can leave a [tip on Ko-fi](https://ko-fi.com/santtunykanen).
+Coriolis is free. If it helps you, you can
+[leave a tip on Ko-fi](https://ko-fi.com/santtunykanen).
