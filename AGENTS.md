@@ -65,6 +65,12 @@ coriolis/
    - After touching shared code: run build\Release\coriolis_tests.exe, and compile the firmware (docs/BUILD.md section 6).
    - Maintain documentation integrity: preserve docstrings and architectural comments across edits.
 
+## Visual Design and Prose (No Generic AI/Vibecoding Tropes)
+
+- Coriolis's web showcase (`site/`) and manuals follow a Braun / Dieter Rams industrial hardware manual aesthetic: sharp corners (`2px-6px`), crisp `1px` hairlines, tabular monospace spec tables, and restrained matte surfaces.
+- Avoid telltale AI-slop UI tropes: no thick colored left- or top-borders on rounded dark cards, no pill-badge walls (`border-radius: 999px` chip rows), no glowing neon borders/shadows, and no generic gradient-text headings.
+- In prose: avoid em-dash overuse (`—`), generic AI buzzwords ("delve", "seamless", "elevate", "cutting-edge", "tapestry"), and formulaic "not just X, it's Y" phrasing.
+
 ## Authorship and Attribution
 
 - Commits are authored only by Santtu Nykänen. Never add `Co-Authored-By` trailers,
